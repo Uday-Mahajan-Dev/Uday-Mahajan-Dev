@@ -24,7 +24,7 @@ I build production minded systems that turn data into decisions: forecasting sev
 | [**AlgoVerse**](https://github.com/Uday-Mahajan-Dev/AlgoVerse) | Data structures and algorithms learning platform with deterministic visualisers, sandboxed Python, Java and C++ execution through Judge0, and role based course delivery for students, educators and institutions. | FastAPI, Flutter, Judge0, Docker, SQLAlchemy |
 | [**AarogyaFlow OCR**](https://github.com/Uday-Mahajan-Dev/AarogyaFlow-OCR) | Medical document AI microservice that converts prescriptions and lab reports into structured clinical JSON, with confidence scores, human review flags and fully offline inference through local models. | FastAPI, PaddleOCR, Ollama, Gemini, Docker |
 | [**SkyPulse**](https://github.com/Uday-Mahajan-Dev/SkyPulse) | Airline data warehouse with a star schema, a full OLAP API and an ensemble classifier that predicts passenger satisfaction at 94.8% accuracy. [Live](https://skypulse-tawny-eight.vercel.app) | FastAPI, pandas, XGBoost, LightGBM, React |
-| [**NOVA Office Walkthrough**](https://github.com/Uday-Mahajan-Dev/office-ar-walkthrough) | First person AR and VR walkthrough of a Unity built office running in the browser, with BVH capsule collision and WebXR headset support in a 95 KB scene. | Unity, Three.js, WebXR, TypeScript |
+| [**NOVA Office Walkthrough**](https://github.com/Uday-Mahajan-Dev/office-ar-walkthrough) | First person AR and VR walkthrough of a Unity built office running in the browser, with BVH capsule collision and WebXR headset support in a 95 KB scene. [Live](https://office-ar-walkthrough.vercel.app) | Unity, Three.js, WebXR, TypeScript |
 
 ### More Work
 
