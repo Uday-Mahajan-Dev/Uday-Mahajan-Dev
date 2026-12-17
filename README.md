@@ -25,17 +25,17 @@ I build production minded systems that turn data into decisions: forecasting sev
 | [**AlgoVerse**](https://github.com/Uday-Mahajan-Dev/AlgoVerse) | Data structures and algorithms learning platform with deterministic visualisers, sandboxed Python, Java and C++ execution through Judge0, and role based course delivery for students, educators and institutions. | Team of four. I designed the backend architecture and built most of the core platform. <br>*FastAPI, Flutter, Judge0, Docker* |
 | [**AarogyaFlow OCR**](https://github.com/Uday-Mahajan-Dev/AarogyaFlow-OCR) | Medical document AI microservice that converts prescriptions and lab reports into structured clinical JSON, with confidence scores, human review flags and fully offline inference through local models. | Solo project, designed and built end to end. <br>*FastAPI, PaddleOCR, Ollama, Docker* |
 | [**SkyPulse**](https://github.com/Uday-Mahajan-Dev/SkyPulse) | Airline data warehouse with a star schema, a full OLAP API and an ensemble classifier that predicts passenger satisfaction at 94.8% accuracy. [Live](https://skypulse-tawny-eight.vercel.app) | Team of three. I built the backend and the ML pipeline. <br>*FastAPI, pandas, XGBoost, LightGBM* |
-| [**NOVA Office Walkthrough**](https://github.com/Uday-Mahajan-Dev/office-ar-walkthrough) | First person AR and VR walkthrough of a Unity built office running in the browser, with BVH capsule collision and WebXR headset support in a 95 KB scene. [Live](https://office-ar-walkthrough.vercel.app) | *Unity, Three.js, WebXR, TypeScript* |
+| [**NOVA Office Walkthrough**](https://github.com/Uday-Mahajan-Dev/office-ar-walkthrough) | First person AR and VR walkthrough of a Unity built office running in the browser, with BVH capsule collision and WebXR headset support in a 95 KB scene. [Live](https://office-ar-walkthrough.vercel.app) | Solo project. <br>*Unity, Three.js, WebXR, TypeScript* |
 
 ### More Work
 
 | Project | Summary |
 |:---|:---|
 | [Blind Help](https://github.com/Uday-Mahajan-Dev/Blind_Help) | Real time navigation assistant for visually impaired users using YOLOv8 detection, MiDaS depth estimation and spoken directions. Robotics project built with one teammate |
-| [UniCred](https://github.com/Uday-Mahajan-Dev/UniCred) | Verifiable digital credential platform for institutions, citizens and employers with QR verification. [Live](https://unicredukm.netlify.app) |
-| [Solar AR](https://github.com/Uday-Mahajan-Dev/Solar_AR) | Browser based augmented reality solar system built with Unity WebGL and MindAR. [Live](https://solar-ar-six.vercel.app) |
-| [Festune](https://github.com/Uday-Mahajan-Dev/Django-Festune) | College event management system with OTP sign in, registrations and scheduled reminders |
-| [Weather API Service](https://github.com/Uday-Mahajan-Dev/Api_Assignment) | Node.js and Express integration of OpenWeatherMap with caching and filtering |
+| [UniCred](https://github.com/Uday-Mahajan-Dev/UniCred) | Verifiable digital credential platform for institutions, citizens and employers with QR verification. Solo project. [Live](https://unicredukm.netlify.app) |
+| [Solar AR](https://github.com/Uday-Mahajan-Dev/Solar_AR) | Browser based augmented reality solar system built with Unity WebGL and MindAR. Solo project. [Live](https://solar-ar-six.vercel.app) |
+| [Festune](https://github.com/Uday-Mahajan-Dev/Django-Festune) | College event management system with OTP sign in, registrations and scheduled reminders. Solo project |
+| [Weather API Service](https://github.com/Uday-Mahajan-Dev/Api_Assignment) | Node.js and Express integration of OpenWeatherMap with caching and filtering. Solo project |
 | [RASA Chatbot](https://github.com/Uday-Mahajan-Dev/RASA) | Rasa conversational assistant. Team of five; I developed the chatbot while teammates handled hosting |
 
 ### Technical Skills
