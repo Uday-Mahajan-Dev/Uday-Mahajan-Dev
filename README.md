@@ -98,3 +98,7 @@ I build production minded systems that turn data into decisions: forecasting sev
 ---
 
 <p align="center">Open to software engineering, machine learning and data engineering opportunities.</p>
+
+<p align="center">
+<a href="https://www.linkedin.com/in/uday-mahajan-a61a71328"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
