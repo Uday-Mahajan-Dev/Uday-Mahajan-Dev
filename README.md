@@ -10,32 +10,33 @@ I build production minded systems that turn data into decisions: forecasting sev
 
 ### About
 
-* I design end to end platforms, from data pipelines and model training to APIs, dashboards and deployment.
+* I build end to end platforms, from data pipelines and model training to APIs, dashboards and deployment.
+* In team projects I usually own the machine learning and backend, and I have also shipped complete systems on my own.
 * My work centres on safety critical and public good problems: disaster response, healthcare, accessibility and education.
 * I care about engineering discipline: calibrated models, chronological validation, fail safe defaults, test suites and clear documentation.
-* Recognition: **AlgoVerse** was shortlisted in the Seva First Innovation Challenge, and **CycloneGuard** was built for Build with AI: Code for Communities.
+* Recognition: **AlgoVerse** was shortlisted in the Seva First Innovation Challenge, and **CycloneGuard** was built for Build with AI: Code for Communities. **VajraNowcast** was my Smart India Hackathon 2026 project.
 
 ### Featured Projects
 
-| Project | What it does | Stack |
+| Project | What it does | Team and my role |
 |:---|:---|:---|
-| [**VajraNowcast**](https://github.com/Uday-Mahajan-Dev/vajranowcast) | Severe storm nowcasting for India at zero to six hour lead times. Calibrated gradient boosted model trained on 3.7 million hours of ERA5 data across 54 stations, ROC AUC 0.948 on unseen data, with a deterministic safety guard. [Live](https://vajranowcast.vercel.app) | Python, FastAPI, scikit learn, Next.js, Supabase |
-| [**CycloneGuard**](https://github.com/Uday-Mahajan-Dev/cycloneguard) | Anticipatory cyclone defence platform. Models storm surge on 30 m elevation data, intersects flood polygons with hospitals and substations in PostGIS, and generates grid tripping plans and multilingual alerts with Gemini. [Live](https://cycloneguard.vercel.app) | Next.js, FastAPI, PostGIS, Deck.gl, Gemini |
-| [**AlgoVerse**](https://github.com/Uday-Mahajan-Dev/AlgoVerse) | Data structures and algorithms learning platform with deterministic visualisers, sandboxed Python, Java and C++ execution through Judge0, and role based course delivery for students, educators and institutions. | FastAPI, Flutter, Judge0, Docker, SQLAlchemy |
-| [**AarogyaFlow OCR**](https://github.com/Uday-Mahajan-Dev/AarogyaFlow-OCR) | Medical document AI microservice that converts prescriptions and lab reports into structured clinical JSON, with confidence scores, human review flags and fully offline inference through local models. | FastAPI, PaddleOCR, Ollama, Gemini, Docker |
-| [**SkyPulse**](https://github.com/Uday-Mahajan-Dev/SkyPulse) | Airline data warehouse with a star schema, a full OLAP API and an ensemble classifier that predicts passenger satisfaction at 94.8% accuracy. [Live](https://skypulse-tawny-eight.vercel.app) | FastAPI, pandas, XGBoost, LightGBM, React |
-| [**NOVA Office Walkthrough**](https://github.com/Uday-Mahajan-Dev/office-ar-walkthrough) | First person AR and VR walkthrough of a Unity built office running in the browser, with BVH capsule collision and WebXR headset support in a 95 KB scene. [Live](https://office-ar-walkthrough.vercel.app) | Unity, Three.js, WebXR, TypeScript |
+| [**VajraNowcast**](https://github.com/Uday-Mahajan-Dev/vajranowcast) | Severe storm nowcasting for India at zero to six hour lead times. Calibrated gradient boosted model trained on 3.7 million hours of ERA5 data across 54 stations, ROC AUC 0.948 on unseen data, with a deterministic safety guard. [Live](https://vajranowcast.vercel.app) | Smart India Hackathon 2026, team of six. I built the ML model, backend and deployment. <br>*Python, FastAPI, scikit learn, Supabase* |
+| [**CycloneGuard**](https://github.com/Uday-Mahajan-Dev/cycloneguard) | Anticipatory cyclone defence platform. Models storm surge on 30 m elevation data, intersects flood polygons with hospitals and substations in PostGIS, and generates grid tripping plans and multilingual alerts with Gemini. [Live](https://cycloneguard.vercel.app) | Duo project. I built the backend, spatial engine and AI layer. <br>*FastAPI, PostGIS, Gemini* |
+| [**AlgoVerse**](https://github.com/Uday-Mahajan-Dev/AlgoVerse) | Data structures and algorithms learning platform with deterministic visualisers, sandboxed Python, Java and C++ execution through Judge0, and role based course delivery for students, educators and institutions. | Team of four. I designed the backend architecture and built most of the core platform. <br>*FastAPI, Flutter, Judge0, Docker* |
+| [**AarogyaFlow OCR**](https://github.com/Uday-Mahajan-Dev/AarogyaFlow-OCR) | Medical document AI microservice that converts prescriptions and lab reports into structured clinical JSON, with confidence scores, human review flags and fully offline inference through local models. | Solo project, designed and built end to end. <br>*FastAPI, PaddleOCR, Ollama, Docker* |
+| [**SkyPulse**](https://github.com/Uday-Mahajan-Dev/SkyPulse) | Airline data warehouse with a star schema, a full OLAP API and an ensemble classifier that predicts passenger satisfaction at 94.8% accuracy. [Live](https://skypulse-tawny-eight.vercel.app) | Team of three. I built the backend and the ML pipeline. <br>*FastAPI, pandas, XGBoost, LightGBM* |
+| [**NOVA Office Walkthrough**](https://github.com/Uday-Mahajan-Dev/office-ar-walkthrough) | First person AR and VR walkthrough of a Unity built office running in the browser, with BVH capsule collision and WebXR headset support in a 95 KB scene. [Live](https://office-ar-walkthrough.vercel.app) | *Unity, Three.js, WebXR, TypeScript* |
 
 ### More Work
 
 | Project | Summary |
 |:---|:---|
-| [Blind Help](https://github.com/Uday-Mahajan-Dev/Blind_Help) | Real time navigation assistant for visually impaired users using YOLOv8 detection, MiDaS depth estimation and spoken directions |
+| [Blind Help](https://github.com/Uday-Mahajan-Dev/Blind_Help) | Real time navigation assistant for visually impaired users using YOLOv8 detection, MiDaS depth estimation and spoken directions. Robotics project built with one teammate |
 | [UniCred](https://github.com/Uday-Mahajan-Dev/UniCred) | Verifiable digital credential platform for institutions, citizens and employers with QR verification. [Live](https://unicredukm.netlify.app) |
 | [Solar AR](https://github.com/Uday-Mahajan-Dev/Solar_AR) | Browser based augmented reality solar system built with Unity WebGL and MindAR. [Live](https://solar-ar-six.vercel.app) |
 | [Festune](https://github.com/Uday-Mahajan-Dev/Django-Festune) | College event management system with OTP sign in, registrations and scheduled reminders |
 | [Weather API Service](https://github.com/Uday-Mahajan-Dev/Api_Assignment) | Node.js and Express integration of OpenWeatherMap with caching and filtering |
-| [RASA Chatbot](https://github.com/Uday-Mahajan-Dev/RASA) | Rasa conversational assistant served through Flask |
+| [RASA Chatbot](https://github.com/Uday-Mahajan-Dev/RASA) | Rasa conversational assistant. Team of five; I developed the chatbot while teammates handled hosting |
 
 ### Technical Skills
 
